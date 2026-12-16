@@ -1012,7 +1012,7 @@
           '<button class="tab on" id="tab-cube" role="tab" aria-selected="true" aria-controls="case-stage" data-tab="cube">Cube</button>' +
           '<button class="tab" id="tab-net" role="tab" aria-selected="false" aria-controls="case-net" data-tab="net" tabindex="-1">Diagram</button>' +
         '</div>' +
-        '<div class="stage" id="case-stage" role="tabpanel" aria-labelledby="tab-cube" style="min-height:260px"></div>' +
+        '<div class="stage" id="case-stage" role="tabpanel" aria-labelledby="tab-cube" style="height:clamp(260px,46vh,400px)"></div>' +
         '<div class="stage" id="case-net" role="tabpanel" aria-labelledby="tab-net" style="display:none;padding:20px"></div>' +
         '<div class="player-controls">' +
           '<button class="btn icon" data-prev="1" aria-label="Step back">' + icon('prev', 14) + '</button>' +

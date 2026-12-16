@@ -93,14 +93,25 @@
   }
 
   Cube3D.prototype.resize = function () {
-    var rect = this.container.getBoundingClientRect();
-    var w = Math.max(40, Math.round(rect.width || this.container.clientWidth || 300));
-    var h = Math.max(40, Math.round(rect.height || this.container.clientHeight || 300));
-    this.dpr = window.devicePixelRatio || 1;
+    // Measure the content box (not the border box): the canvas lives inside it,
+    // and sizing it from the border box makes the container grow by its border
+    // on every ResizeObserver pass, which reads as the cube zooming on its own.
+    var cs = global.getComputedStyle(this.container);
+    var w = Math.max(40, Math.round(
+      (this.container.clientWidth || 300) -
+      (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0)));
+    var h = Math.max(40, Math.round(
+      (this.container.clientHeight || 300) -
+      (parseFloat(cs.paddingTop) || 0) - (parseFloat(cs.paddingBottom) || 0)));
+    var dpr = window.devicePixelRatio || 1;
+    var bw = Math.round(w * dpr), bh = Math.round(h * dpr);
+    if (this.w === w && this.h === h && this.dpr === dpr &&
+        this.canvas.width === bw && this.canvas.height === bh) return;
+    this.dpr = dpr;
     this.w = w;
     this.h = h;
-    this.canvas.width = Math.round(w * this.dpr);
-    this.canvas.height = Math.round(h * this.dpr);
+    this.canvas.width = bw;
+    this.canvas.height = bh;
     this.canvas.style.width = w + 'px';
     this.canvas.style.height = h + 'px';
     this.render();

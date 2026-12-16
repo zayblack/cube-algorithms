@@ -2,7 +2,7 @@
  * Service Worker — caches the single HTML file for offline use.
  * Version bump this when you rebuild to force update.
  */
-const CACHE_NAME = 'cube-algs-v5';
+const CACHE_NAME = 'cube-algs-v6';
 const ASSETS = [
   './rubiks-cube.html',
   './manifest.json'
