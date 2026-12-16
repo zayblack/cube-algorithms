@@ -128,7 +128,7 @@
       net: N.render(caseCube, { focus: spec.focus }),
       caseCube: caseCube
     };
-    c.thumb = spec.set === 'f2l' ? N.renderF2L(caseCube) : N.renderLL(caseCube);
+    c.thumb = spec.set === 'f2l' ? N.renderF2L(caseCube) : N.renderLL(caseCube, { mode: spec.set });
     BY_ID[c.id] = c;
     return c;
   }
