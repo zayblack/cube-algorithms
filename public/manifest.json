@@ -1,0 +1,18 @@
+{
+  "name": "Cube Algorithms",
+  "short_name": "Cube Algs",
+  "description": "Offline 3x3x3 Rubik's cube algorithm reference: beginner method, all 41 F2L, 57 OLL and 21 PLL cases, each verified by a built-in simulator.",
+  "start_url": "./rubiks-cube.html",
+  "display": "standalone",
+  "background_color": "#080b10",
+  "theme_color": "#080b10",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23080b10'/><rect x='6' y='6' width='8' height='8' rx='2' fill='%23e33b3b'/><rect x='18' y='6' width='8' height='8' rx='2' fill='%2317b25c'/><rect x='6' y='18' width='8' height='8' rx='2' fill='%231d6ff2'/><rect x='18' y='18' width='8' height='8' rx='2' fill='%23ffd500'/></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

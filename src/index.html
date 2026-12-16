@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080b10">
+<meta name="description" content="Offline 3x3x3 Rubik's cube algorithm reference: beginner method, all 41 F2L, 57 OLL and 21 PLL cases, each verified by a built-in simulator.">
+<title>Cube Algorithms — F2L, OLL, PLL</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23080b10'/%3E%3Crect x='6' y='6' width='8' height='8' rx='2' fill='%23e33b3b'/%3E%3Crect x='18' y='6' width='8' height='8' rx='2' fill='%2317b25c'/%3E%3Crect x='6' y='18' width='8' height='8' rx='2' fill='%231d6ff2'/%3E%3Crect x='18' y='18' width='8' height='8' rx='2' fill='%23ffd500'/%3E%3C/svg%3E">
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#080b10">
+<style>
+/*__STYLES__*/
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#page">Skip to content</a>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"></div>
+      <div>
+        <div class="brand-title">Cube Algorithms</div>
+        <div class="brand-sub">3×3 reference</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+    <div class="sidebar-foot">
+      <span class="offline-pill"><span class="dot"></span> Works offline</span>
+      <span id="foot-note">128 cases · 1 file · no account</span>
+    </div>
+  </aside>
+
+  <div class="main" id="main">
+    <div class="topbar">
+      <div class="crumbs" id="crumbs"><span>Cube Algorithms</span></div>
+      <div class="search-wrap" role="search">
+        <label class="sr-only" for="search">Search cases</label>
+        <svg class="search-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input class="search" id="search" type="search" placeholder="Search cases, names, algorithms" autocomplete="off" spellcheck="false" aria-keyshortcuts="/">
+      </div>
+    </div>
+    <main class="page" id="page" tabindex="-1"></main>
+  </div>
+</div>
+
+<div class="sheet-backdrop" id="backdrop"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Case details"></aside>
+<div id="status" class="sr-only" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div style="padding:40px;color:#e9f0f7;font-family:system-ui,sans-serif">
+    This page needs JavaScript to draw and animate the cube. Everything runs locally — no network access is required.
+  </div>
+</noscript>
+
+<script>
+/*__ENGINE__*/
+</script>
+<script>
+/*__DATA__*/
+</script>
+<script>
+/*__RENDER2D__*/
+</script>
+<script>
+/*__RENDER3D__*/
+</script>
+<script>
+/*__APP__*/
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>
